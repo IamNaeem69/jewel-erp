@@ -1,0 +1,25 @@
+{
+  "name": "jewel-erp",
+  "version": "1.0.0",
+  "description": "Modern local-first Jewelry Showroom ERP with INR billing, rough estimate slips, wastage tracking, print templates, and backup sync.",
+  "main": "electron/main.mjs",
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite",
+    "dev:server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "desktop": "electron ."
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^45.8.2",
+    "vite": "^6.3.5"
+  }
+}
